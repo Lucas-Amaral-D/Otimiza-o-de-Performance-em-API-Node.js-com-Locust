@@ -1,0 +1,13 @@
+node_modules/
+**/node_modules/
+
+__pycache__/
+*.pyc
+
+.env
+.env.*
+
+Captura de tela 2026-05-23 091006.png
+
+.DS_Store
+Thumbs.db
